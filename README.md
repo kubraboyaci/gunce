@@ -1,4 +1,4 @@
-# Asistan
+# Günce
 
 Windows masaüstünde duran günlük planlama widget'ı. "yarın 15:00 diş hekimi" gibi düz Türkçe bir cümleyi tarihe, saate ve işe çevirir.
 
@@ -24,7 +24,7 @@ Git Bash'te derle:
 bash derle.sh
 ```
 
-PowerShell'de kur (Belgeler\Asistan klasörüne kopyalar ve açılışta başlatır):
+PowerShell'de kur. Program `Asistan` adıyla Belgeler\Asistan klasörüne kopyalanır ve açılışta başlar:
 
 ```powershell
 .\kur.ps1
